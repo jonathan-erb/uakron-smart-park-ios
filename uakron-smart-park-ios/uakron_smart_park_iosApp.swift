@@ -6,10 +6,16 @@
 //
 
 import SwiftUI
+import ArcGIS
 
 @main
 struct uakron_smart_park_iosApp: App {
-    var body: some Scene {
+    
+    init() {
+        ArcGISEnvironment.apiKey = APIKey("{APIKey}")
+    }
+    
+    var body: some SwiftUI.Scene {
         WindowGroup {
             ContentView()
         }

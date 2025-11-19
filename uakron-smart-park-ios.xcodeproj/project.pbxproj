@@ -6,6 +6,10 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		890CD8B02ECD939200C8C190 /* ArcGIS in Frameworks */ = {isa = PBXBuildFile; productRef = 890CD8AF2ECD939200C8C190 /* ArcGIS */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		890CD8922ECD92AA00C8C190 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -52,6 +56,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				890CD8B02ECD939200C8C190 /* ArcGIS in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -112,6 +117,7 @@
 			);
 			name = "uakron-smart-park-ios";
 			packageProductDependencies = (
+				890CD8AF2ECD939200C8C190 /* ArcGIS */,
 			);
 			productName = "uakron-smart-park-ios";
 			productReference = 890CD8842ECD92A800C8C190 /* uakron-smart-park-ios.app */;
@@ -195,6 +201,9 @@
 			);
 			mainGroup = 890CD87B2ECD92A800C8C190;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				890CD8AE2ECD939200C8C190 /* XCRemoteSwiftPackageReference "arcgis-maps-sdk-swift" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 890CD8852ECD92A800C8C190 /* Products */;
 			projectDirPath = "";
@@ -570,6 +579,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		890CD8AE2ECD939200C8C190 /* XCRemoteSwiftPackageReference "arcgis-maps-sdk-swift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/Esri/arcgis-maps-sdk-swift";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 200.8.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		890CD8AF2ECD939200C8C190 /* ArcGIS */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 890CD8AE2ECD939200C8C190 /* XCRemoteSwiftPackageReference "arcgis-maps-sdk-swift" */;
+			productName = ArcGIS;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 890CD87C2ECD92A800C8C190 /* Project object */;
 }
